@@ -1,0 +1,6 @@
+{
+  "name": "Bunsmash — Smash Burgers, Build Your Own & Combos",
+  "description": "Smashed beef burgers, crispy fried chicken, interactive exploded burger customizer, golden fries, iced cola combos, and fast NYC pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

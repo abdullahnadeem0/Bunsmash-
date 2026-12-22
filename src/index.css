@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+:root {
+  --bun-red: #B5121B;
+  --bun-red-bright: #CB1A24;
+  --bun-red-deep: #8E0C14;
+  --bun-yellow: #F7C631;
+  --bun-yellow-light: #FAD44D;
+  --bun-yellow-ray: #ECA918;
+  --bun-cream: #F3EAD9;
+  --bun-cream-soft: #FAF5EB;
+  --bun-white: #FFFFFF;
+  --bun-ink: #171311;
+  --bun-ink-soft: #4F453F;
+  --bun-border: rgba(23, 19, 17, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bun-red);
+    color: var(--bun-ink);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: "Anton", Impact, sans-serif;
+  letter-spacing: -0.01em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.font-script {
+  font-family: "Lobster", Georgia, serif;
+}
+
+.hero-radial-bg {
+  background:
+    radial-gradient(circle at 66% 52%, rgba(226, 42, 48, 0.85) 0%, rgba(181, 18, 27, 0.98) 46%, rgba(132, 10, 18, 1) 100%);
+}
+
+.sunburst-bg {
+  background: repeating-conic-gradient(
+    from 0deg,
+    #F8CC36 0deg 10deg,
+    #EBB41D 10deg 20deg
+  );
+}
+
+.burger-shadow-hero {
+  filter: drop-shadow(0 30px 44px rgba(40, 4, 8, 0.55));
+}
+
+.burger-shadow-yellow {
+  filter: drop-shadow(0 24px 30px rgba(102, 65, 0, 0.28));
+}
+
+.burger-shadow-cream {
+  filter: drop-shadow(0 18px 24px rgba(28, 18, 10, 0.18));
+}
+
+.burger-shadow-card {
+  filter: drop-shadow(0 14px 20px rgba(23, 19, 17, 0.16));
+}
+
+.layer-shadow {
+  filter: drop-shadow(0 16px 18px rgba(42, 24, 2, 0.24));
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0) rotate(-4deg);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translate3d(0, 18px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes burgerSwapIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.86) rotate(-5deg) translate3d(32px, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes badgePop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.26);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes bobChevron {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 5px, 0);
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes burgerBlink {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) rotate(-4deg) translate3d(20px, 8px, 0);
+    filter: brightness(1.32);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.04) rotate(0.8deg) translate3d(0, -4px, 0);
+    filter: brightness(1.08);
+  }
+  65% {
+    opacity: 0.72;
+    filter: brightness(1.2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg) translate3d(0, 0, 0);
+    filter: brightness(1);
+  }
+}
+
+@keyframes activeThumbBlink {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 2px #F7C631, 0 8px 18px rgba(32, 4, 6, 0.45);
+  }
+  50% {
+    opacity: 0.78;
+    box-shadow: 0 0 0 4px rgba(247, 198, 49, 0.75), 0 0 22px rgba(247, 198, 49, 0.65);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.6s ease-in-out infinite;
+}
+
+.animate-badge-float {
+  animation: floatSlow 3.8s ease-in-out infinite;
+}
+
+.animate-burger-swap {
+  animation: burgerSwapIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-burger-blink {
+  animation: burgerBlink 0.78s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-thumb-blink {
+  animation: activeThumbBlink 1.35s ease-in-out infinite;
+}
+
+.animate-pop-in {
+  animation: popIn 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-badge-pop {
+  animation: badgePop 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.animate-bob-chevron {
+  animation: bobChevron 1.8s ease-in-out infinite;
+}
+
+.animate-spin-sun {
+  animation: spinSlow 60s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-gentle,
+  .animate-badge-float,
+  .animate-burger-swap,
+  .animate-burger-blink,
+  .animate-thumb-blink,
+  .animate-pop-in,
+  .animate-badge-pop,
+  .animate-bob-chevron,
+  .animate-spin-sun {
+    animation: none !important;
+    transition: none !important;
+  }
+}
