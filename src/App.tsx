@@ -15,6 +15,7 @@ import {
   type PickupLocation,
 } from './data/siteData';
 import { getExplodedBurgerLayers, getTransparentCutout } from './utils/imageCutout';
+import { Watermark } from './components/Watermark';
 
 const STORAGE_KEY = 'bunsmash_bag_v1';
 
@@ -252,6 +253,8 @@ export default function App() {
           </button>
         </div>
       </div>
+<Watermark/>
+      
     </div>
   );
 }
